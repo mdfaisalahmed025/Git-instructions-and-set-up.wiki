@@ -1,7 +1,7 @@
 # how to push from vs code to the git repository 
 ### installing the git application on your computer 
 ### go to your project terminal and type " git init "
-### next copy past your git repository web URL in HTTPS form and  type "git remote origin and paste the URL that you copied
+### next copy past your git repository web URL in HTTPS form and  type "git remote add origin and paste the URL that you copied
 ### then type git commit -m " write your commit here "
 ### then type "git add ."
 ### type git push
